@@ -1,4 +1,4 @@
-FROM ghcr.io/cyber-dojo-languages/rbase:5bdb114
+FROM ghcr.io/cyber-dojo-languages/rbase:e4a9d23@sha256:b95ae4408a3f917ccaf017ebdc0d567dffa413e183fe4a06549e8feafb0cbcb8
 LABEL maintainer=jon@jaggersoft.com
 
 RUN apt-get install --yes wget
